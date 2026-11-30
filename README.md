@@ -115,6 +115,3 @@ src="./assets/download.gif">
 
 
 <p>
-  Thanks for visiting! 🚀<br>
-  Enjoy it!! o/
-</p>
