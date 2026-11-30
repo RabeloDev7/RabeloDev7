@@ -105,7 +105,10 @@ src="./assets/download.gif">
 <h2>🎯 Currently Learning</h2>
 
 <p>
-  Advanced Java and Spring Boot, Software Architecture, Artificial Intelligence, Machine Learning, and Python for Data Science.
+  <h2>🎯 Currently Learning</h2>
+
+<p>
+  Java and Spring Boot, Software Architecture, RESTful APIs, Artificial Intelligence, Machine Learning, and Python for Data Science.
 </p>
 
 <br>
